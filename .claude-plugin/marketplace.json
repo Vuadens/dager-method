@@ -1,0 +1,17 @@
+{
+  "name": "dager-method",
+  "owner": {
+    "name": "Vuadens",
+    "url": "https://github.com/Vuadens"
+  },
+  "metadata": {
+    "description": "Skill de estudio basada en las técnicas de Dager (Dot Dager) y en evidencia sobre aprendizaje."
+  },
+  "plugins": [
+    {
+      "name": "dager-method",
+      "source": "./",
+      "description": "Método de estudio basado en evidencia y en las técnicas de Dager (Dot Dager)."
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "dager-method",
+  "version": "1.0.0",
+  "description": "Método de estudio basado en evidencia y en las técnicas de Dager (Dot Dager): planes por materia, sesiones guiadas, pruebas de una pregunta por vez, repaso espaciado y registro de errores.",
+  "author": { "name": "Vuadens", "url": "https://github.com/Vuadens" },
+  "homepage": "https://github.com/Vuadens/dager-method",
+  "repository": "https://github.com/Vuadens/dager-method",
+  "license": "MIT",
+  "keywords": ["estudio", "study", "aprendizaje", "spaced-repetition", "active-recall", "universidad"]
+}
