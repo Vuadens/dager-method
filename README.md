@@ -12,6 +12,8 @@ Estudio Ingeniería en Sistemas. Durante el cuatrimestre, nada. Dos semanas ante
 
 No era que fuera tonto. Bueno, a lo mejor un poco, hay que considerarlo. Pero el problema principal era el método.
 
+![Cómo estudiaba antes](assets/antes.png)
+
 Buscando cómo arreglarlo me puse a ver videos sobre cómo estudiar, entre ellos los de [Dager](https://www.youtube.com/@DotDager), leí parte de la investigación sobre el tema y me quedé con lo que me sirvió. Le sumé cosas mías, saqué otras que no me cerraban y lo convertí en una skill para que Claude me haga estudiar en serio.
 
 > No es un proyecto oficial de Dager ni tiene nada que ver con él. Saqué ideas de sus videos y las mezclé con otras.
@@ -28,6 +30,10 @@ Le hablás a Claude como le hablarías al boludo de al lado. "Tengo parcial de F
 - **Te destraba sin resolverte el ejercicio.** Te tira la pista más chiquita que te sirva. Si le pedís la solución te la da, no te va a hacer sufrir de gusto.
 - **Te dice qué repasar hoy** según tus errores y lo que te toca.
 - **Te explica por qué estudiás un montón y no te rinde.** Spoiler, seguramente sea lo mismo que me pasaba a mí.
+
+Dibujado queda así.
+
+<p align="center"><img src="assets/ahora.png" alt="Cómo funciona la skill" width="520"></p>
 
 Si le das permiso, guarda el seguimiento de cada materia en `~/estudio/<materia>/`, con el plan, las preguntas de repaso, los errores y las dudas que te quedaron. Así la retomás otro día sin explicarle todo de nuevo como si fuera el profe que no te reconoce en el final.
 
