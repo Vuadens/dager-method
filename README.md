@@ -53,13 +53,13 @@ Si sos de los que prefieren hacer todo a mano, copiá la carpeta `skills/dager-m
 
 ### Ojo con una cosa
 
-Al final de [`SKILL.md`](skills/dager-method/SKILL.md) hay una sección que se llama "Preferencias de este estudiante". Son mis manías, como nada de emojis, diagramas siempre en draw.io o una carpeta por día. Si no te sirven, borrala o poné las tuyas. No te voy a obligar a usar draw.io, no soy tan sociópata.
+Al final de [`SKILL.md`](skills/dager-method/SKILL.md) hay una sección que se llama "Preferencias de este estudiante". Son mis manías, como nada de emojis, diagramas siempre en draw.io o una carpeta por día. Si no te sirven, borrala o poné las tuyas. No te voy a obligar a usar draw.io, no soy tan sociópata. Aunque los pitos ahí quedan prolijísimos.
 
 ## En qué me basé, versión corta
 
 Llegamos más o menos a la mitad del README, que es donde estadísticamente te vas. Así que rápido.
 
-**Releer no es estudiar.** Releer, subrayar con quince resaltadores o ver la clase de nuevo te hace sentir que sabés, porque todo te suena. Si tu apunte parece una bandera del orgullo, no tenés un resumen, tenés una carroza. Que te suene no es saberlo. Lo que fija es cerrar todo y tratar de sacarlo de la cabeza. Lectura activa siempre, para pasiva ya está tu hermana.
+**Releer no es estudiar.** Releer, subrayar con quince resaltadores o ver la clase de nuevo te hace sentir que sabés, porque todo te suena. Si a fin de cuatrimestre lo único nuevo en tu apunte son los pitos del margen, no estudiaste, dibujaste. Que te suene no es saberlo. Lo que fija es cerrar todo y tratar de sacarlo de la cabeza. Lectura activa siempre, para pasiva ya está tu hermana.
 
 **No copies la clase palabra por palabra.** Lo único que te llevás es una tendinitis. Escribí con tus palabras, como si se lo explicaras al boludo de al lado que se colgó mirando el celular. O a tu gato, que te va a dar la misma bola pero te juzga menos.
 
@@ -69,7 +69,7 @@ Llegamos más o menos a la mitad del README, que es donde estadísticamente te v
 
 **Mezclá temas cuando practicás.** En el examen nadie te avisa de qué unidad es cada ejercicio.
 
-**El celular en otra pieza.** Arriba de la mesa está a una notificación de convertirse en moléstame y decime Marta. No le vas a ganar a TikTok, así que ni lo intentes. Si te querés distraer poné un timer de cinco minutos y scrolleá con culpa, pero sin silloncito, sin snacks y sin cafecito.
+**El celular en otra pieza.** Tu cerebro es single core, no podés estudiar y mirar pitos en Twitter al mismo tiempo. No le vas a ganar a TikTok, así que ni lo intentes. Si te querés distraer poné un timer de cinco minutos y scrolleá con culpa, pero sin silloncito, sin snacks y sin cafecito.
 
 **Sesiones cortas y a dormir.** Ocho horas sentado con la cabeza frita no suman. A la cama se va a dormir. Esto lo agregué yo, Dager no habla de dormir, habla de otras cosas en la cama.
 
@@ -93,5 +93,3 @@ Los videos de Dager de donde saqué ideas.
 ## Licencia
 
 [MIT](LICENSE). Usala, rompela, cambiala y pasásela al boludo de al lado.
-
-Si llegaste hasta acá ya tenés toda la información que tenía para darte, e idealmente mayoría de edad.
