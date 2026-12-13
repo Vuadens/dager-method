@@ -1,56 +1,85 @@
 # dager-method
 
-Una skill para Claude que te ayuda a estudiar mejor, no más horas. Junta las técnicas de estudio que enseña [Dager](https://www.youtube.com/@DotDager) con lo que dice la investigación sobre aprendizaje: recuperación activa, repaso espaciado, práctica mezclada, registro de errores y simulacros.
+Una skill para Claude que te ayuda a estudiar mejor sin vivir pegado a la silla.
 
-Sirve para cualquier carrera y cualquier materia: antes de armar nada te pregunta cómo es el examen, cuándo es y cuánto tiempo tenés.
+La armé porque estaba harto de estudiar como el orto.
 
-> Proyecto independiente, no oficial. Resume ideas que Dager comparte públicamente en su canal; todo el crédito de esas ideas es suyo. Mirá sus videos, están en la lista de abajo.
+## Cómo llegué acá
+
+Te cuento cómo estudiaba yo, así te sentís menos solo.
+
+Estudio Ingeniería en Sistemas. Durante el cuatrimestre, nada. Dos semanas antes del parcial, todo. Horas y horas sentado mirando clases grabadas y haciendo ejercicios hasta que la silla tenía la forma de mi culo. Llegaba al parcial quemado, con la cabeza hecha puré, y la nota no tenía nada que ver con todo lo que le había metido.
+
+No era que fuera tonto. Bueno, a lo mejor un poco, hay que considerarlo. Pero el problema principal era el método.
+
+Buscando cómo arreglarlo me puse a ver videos sobre cómo estudiar, entre ellos los de [Dager](https://www.youtube.com/@DotDager), leí parte de la investigación sobre el tema y me quedé con lo que me sirvió. Le sumé cosas mías, saqué otras que no me cerraban y lo convertí en una skill para que Claude me haga estudiar en serio.
+
+> No es un proyecto oficial de Dager ni tiene nada que ver con él. Saqué ideas de sus videos y las mezclé con otras.
 
 ## Qué hace
 
-No hace falta nombrarla: se activa cuando le decís a Claude cosas como "tengo parcial de Física el 20", "tomame examen de la unidad 3" o "qué repaso hoy".
+Le hablás a Claude como le hablarías al boludo de al lado. "Tengo parcial de Física el 20", "tomame examen de la unidad 3", "qué repaso hoy". No hace falta llamarla por el nombre, se da cuenta sola.
 
-- **Plan de una materia.** Te hace un onboarding corto y arma un plan con sesiones diarias cortas, práctica mezclada semanal y simulacros en las dos semanas previas. Si faltan menos de dos semanas, arma un plan de urgencia día por día.
-- **Sesión guiada.** Arranca haciéndote recordar lo de la sesión anterior, sigue con ejercicios y cierra con un repaso sin mirar y 3 a 5 preguntas para la próxima.
-- **Te toma prueba.** Una pregunta por vez, sin darte la respuesta antes de que contestes, con preguntas que piden resolver y explicar, no solo reconocer.
-- **Te destraba sin resolverte el ejercicio.** Te da la pista más chica posible. Si igual querés la solución, te la da.
-- **Qué repasar hoy**, a partir de tu registro de errores y del calendario de repasos.
-- **Diagnóstico** de por qué estudiás mucho y no te rinde.
+- **Te arma el plan de una materia.** Antes te pregunta cómo es el examen y cuándo, porque no es lo mismo un parcial de ejercicios que un oral con un profe que te mira fijo sin pestañear. Si tenés parciales viejos se fija qué temas toman y cómo los preguntan, y prioriza por eso y no por lo que vos sentís que sabés, que ya vimos cómo terminó.
+- **Si faltan menos de dos semanas, plan de emergencia.** Día por día, y te avisa con cariño que va a rendir menos. Pero rinde.
+- **Te guía la sesión de estudio.** Arranca haciéndote acordar lo de la vez pasada sin mirar. Duele un poco, esa es la idea. Después ejercicios nuevos, y al final cerrás con lo que aprendiste y unas preguntas para la próxima. Si se te corta el día seguís desde donde quedaste.
+- **Te toma examen.** Una pregunta por vez y no te da la respuesta hasta que contestes. Nada de leer pregunta y respuesta juntas y sentirte un genio. También te puede guardar preguntas para hacértelas otro día sin avisar, escondidas entre otras. Como un ex, pero útil.
+- **Te corrige con puntaje.** Ejercicios, diagramas o respuestas, con nota parcial y el porqué de cada punto que te saca. Si le discutís, revisa la consigna en vez de hacerse el ofendido.
+- **Te destraba sin resolverte el ejercicio.** Te tira la pista más chiquita que te sirva. Si le pedís la solución te la da, no te va a hacer sufrir de gusto.
+- **Te dice qué repasar hoy** según tus errores y lo que te toca.
+- **Te explica por qué estudiás un montón y no te rinde.** Spoiler, seguramente sea lo mismo que me pasaba a mí.
 
-Si le das permiso, guarda tu seguimiento en `~/estudio/<materia>/`: el plan, las preguntas de repaso (vuelven a los 2, 5, 10 y 17 días) y el registro de errores, para retomar en otra conversación.
+Si le das permiso, guarda el seguimiento de cada materia en `~/estudio/<materia>/`, con el plan, las preguntas de repaso, los errores y las dudas que te quedaron. Así la retomás otro día sin explicarle todo de nuevo como si fuera el profe que no te reconoce en el final.
 
-## Instalación
+## Cómo instalarla
 
-### Claude Code
+### En Claude Code
 
-Dentro de Claude Code:
+Adentro de Claude Code ponés esto:
 
 ```
 /plugin marketplace add Vuadens/dager-method
 /plugin install dager-method@dager-method
 ```
 
-Para actualizar más adelante: `/plugin marketplace update dager-method`.
+Para actualizarla, `/plugin marketplace update dager-method`.
 
-También podés copiar a mano la carpeta `skills/dager-method` dentro de `~/.claude/skills/`.
+Si sos de los que prefieren hacer todo a mano, copiá la carpeta `skills/dager-method` en `~/.claude/skills/` y listo.
 
-### claude.ai (web o app)
+### En claude.ai (web o app)
 
-1. Bajá `dager-method.skill` desde la última versión en [Releases](https://github.com/Vuadens/dager-method/releases/latest).
-2. En Claude, andá a Configuración, a la sección de skills, y subí el archivo.
+1. Bajate `dager-method.skill` de la última versión en [Releases](https://github.com/Vuadens/dager-method/releases/latest).
+2. En Claude andá a Configuración, a la parte de skills, y subilo.
 
-## Las ideas en las que se basa
+### Ojo con una cosa
 
-1. **Recordar antes que releer.** Releer y ver videos da sensación de entender; recordar sin mirar es lo que fija.
-2. **Espaciar antes que acumular.** Lo mismo repartido en varios días se retiene mucho más que en un atracón.
-3. **Intentar antes de ver la solución.** Equivocarse ayuda a fijar.
-4. **Mezclar temas al practicar.** En el examen nadie te dice de qué unidad es cada ejercicio.
-5. **Sesiones cortas con cierre, no maratones.**
-6. **El examen es repaso, no aprendizaje.**
+Al final de [`SKILL.md`](skills/dager-method/SKILL.md) hay una sección que se llama "Preferencias de este estudiante". Son mis manías, como nada de emojis, diagramas siempre en draw.io o una carpeta por día. Si no te sirven, borrala o poné las tuyas. No te voy a obligar a usar draw.io, no soy tan sociópata.
 
-El detalle, con las referencias científicas que cita Dager, está en [`skills/dager-method/references/metodologia.md`](skills/dager-method/references/metodologia.md).
+## En qué me basé, versión corta
 
-## Videos de Dager en los que se basa
+Llegamos más o menos a la mitad del README, que es donde estadísticamente te vas. Así que rápido.
+
+**Releer no es estudiar.** Releer, subrayar con quince resaltadores o ver la clase de nuevo te hace sentir que sabés, porque todo te suena. Que te suene no es saberlo. Lo que fija es cerrar todo y tratar de sacarlo de la cabeza. Lectura activa siempre, para pasiva ya está tu hermana.
+
+**No copies la clase palabra por palabra.** Lo único que te llevás es una tendinitis. Escribí con tus palabras, como si se lo explicaras al boludo de al lado que se colgó mirando el celular. O a tu gato, que te va a dar la misma bola pero te juzga menos.
+
+**Intentá antes de mirar la solución.** Equivocarte es parte de aprender. Y si un tema te queda grande, no es que seas tonto, te faltan prerrequisitos. Casi siempre.
+
+**Repartí el estudio en el tiempo.** Acá me peleo con Dager. Para él repasar espaciado es la cerecita del postre. Para mí, que estudiaba todo dos semanas antes, es el postre entero, con la torta y la velita. Así que en la skill cada pregunta vuelve a los 2, 5, 10 y 17 días, y si la pifiás arranca de nuevo. Como la vida.
+
+**Mezclá temas cuando practicás.** En el examen nadie te avisa de qué unidad es cada ejercicio.
+
+**El celular en otra pieza.** No le vas a ganar a TikTok, así que ni lo intentes. Si te querés distraer poné un timer de cinco minutos y scrolleá con culpa, pero sin silloncito, sin snacks y sin cafecito.
+
+**Sesiones cortas y a dormir.** Ocho horas sentado con la cabeza frita no suman. A la cama se va a dormir. Esto lo agregué yo, Dager no habla de dormir, habla de otras cosas en la cama.
+
+**La IA va después.** Primero leés vos, después le preguntás a Claude. No vamos a redescubrir el fuego, pero tampoco le vamos a pedir a una IA que piense por nosotros, que ya bastante atrofiados estamos. Por eso la skill te pregunta y te corrige, no te resuelve la vida.
+
+Si querés el detalle con los papers (existen, lo juro), está en [`metodologia.md`](skills/dager-method/references/metodologia.md).
+
+## Fuentes
+
+Los videos de Dager de donde saqué ideas.
 
 - [Cómo estudiar (pero bien)](https://www.youtube.com/watch?v=YQfRVo5UwOM)
 - [Cómo recordar todo lo que leés](https://www.youtube.com/watch?v=6Xij6NcnqLc)
@@ -63,4 +92,4 @@ El detalle, con las referencias científicas que cita Dager, está en [`skills/d
 
 ## Licencia
 
-[MIT](LICENSE)
+[MIT](LICENSE). Usala, rompela, cambiala y pasásela al boludo de al lado.
